@@ -1,0 +1,45 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers children horizontally */
+  padding-top: 60px;   /* space for topbar */
+  gap: 60px;
+}
+
+
+.landpage {
+  width: 100%;          /* full container width */
+  max-width: 1200px;    /* optional max width */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  padding: 50px 30px;
+  background-color: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.7);
+  transition: all 0.3s ease;
+}
+
+
+.landpage:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.8);
+}
+
+.title {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #f5f5f5;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+.landpage p {
+  font-size: 1.3rem;
+  color: #ddd;
+  line-height: 1.7;
+}
